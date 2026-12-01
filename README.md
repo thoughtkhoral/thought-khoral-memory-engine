@@ -1,5 +1,12 @@
 # ThoughtKhoral memory engine
 
+## Implementation status
+
+The current component is the room-scoped in-memory ingestion and provenance
+proof. Pi room context is owned by the broker, and the live agent tracks have
+their own acceptance evidence.
+[Project specifications](.ai/specs/README.md#current-applicability) · [Documentation index](docs/README.md)
+
 [Project documentation](docs/README.md) · [Documentation requirements](.ai/specs/what/public-documentation.md)
 
 ## Current workspace context — 2026-11-20

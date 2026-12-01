@@ -24,6 +24,9 @@ apply. Documentation cannot approve implementation, publication or activation.
 
 ## Acceptance criteria
 
+- Describe the memory engine as a separate POC. Its ingestion and
+  provenance evidence applies to the memory fixture, and Pi shared-room
+  transcript verification belongs to the room gateway and Pi worker.
 - Update applicable documentation specs and accepted evidence first, then
   maintain these authored Markdown pages. CI validates; it does not generate
   prose or rewrite specifications.

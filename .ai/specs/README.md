@@ -1,5 +1,13 @@
 # ThoughtKhoral memory engine specifications
 
+## Current applicability
+
+The memory engine remains an incubating room-scoped graph and private
+ingestion proof. The Pi fixture builds context from the broker-owned public
+room transcript. Its acceptance evidence is tracked separately in the
+workspace plan.
+[Workspace source and acceptance map](https://github.com/thoughtkhoral/thought-khoral/blob/main/.ai/specs/how/workspace-state.md)
+
 ## Current workspace state — 2026-11-20
 
 This component remains the incubating in-memory room/provenance and private mediated-ingestion proof at runtime baseline `7b46518`. The published contract and prepared Codex consumers/profile do not enable memory retrieval/writes, an active facilitator, Cognee or durable storage. Existing fixture/receipt/error-handling proof limits and human activation authority remain as specified. No new memory runtime test or implementation is claimed by this documentation refresh.
